@@ -96,6 +96,6 @@
     "vite": "npm:rolldown-vite@latest",
     "vite-plugin-devtools-json": "^1.0.0",
     "vitest": "^5.0.0",
-    "web-vitals": "^4.2.4"
+    "web-vitals": "^6.0.0"
   }
 }
